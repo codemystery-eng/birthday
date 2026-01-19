@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Countdown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Page 1: Countdown -->
+        <section id="page-countdown" class="page active">
+            <div class="stars"></div>
+            <div class="nebula" style="top: 10%; left: 10%;"></div>
+            <div class="nebula"
+                style="bottom: 10%; right: 10%; animation-delay: -5s; background: radial-gradient(circle, rgba(236, 72, 153, 0.1) 0%, rgba(0,0,0,0) 70%);">
+            </div>
+            <div class="container">
+                <h1 class="main-title">The Final Countdown!</h1>
+                <div id="countdown" class="countdown-timer">
+                    <div class="time-block"><span id="days">00</span><label>Days</label></div>
+                    <div class="time-block"><span id="hours">00</span><label>Hours</label></div>
+                    <div class="time-block"><span id="minutes">00</span><label>Minutes</label></div>
+                    <div class="time-block"><span id="seconds">00</span><label>Seconds</label></div>
+                </div>
+                <button id="btn-to-birthday" class="main-btn" disabled>The Time Has Come</button>
+                <p id="countdown-sub" class="subs">Waiting for the clock to strike midnight...</p>
+            </div>
+        </section>
+
+        <!-- Page 2: Birthday -->
+        <section id="page-birthday" class="page">
+            <div class="stars"></div>
+            <div class="nebula"
+                style="top: 15%; right: 10%; background: radial-gradient(circle, rgba(255, 215, 0, 0.12) 0%, rgba(0,0,0,0) 70%);">
+            </div>
+            <div class="nebula"
+                style="bottom: 15%; left: 10%; animation-delay: -3s; background: radial-gradient(circle, rgba(236, 72, 153, 0.12) 0%, rgba(0,0,0,0) 70%);">
+            </div>
+            <div class="confetti-container" id="confetti"></div>
+            <div class="container">
+                <h1 class="birthday-title">Happy Birthday! 🎂</h1>
+                <p class="birthday-msg"></p>
+                <div class="cake-container">
+                    <div class="cake-emoji">🎂🎉🎊</div>
+                </div>
+                <button id="btn-to-letter" class="main-btn">Open Your Letter</button>
+            </div>
+        </section>
+
+        <!-- Page 3: Letter -->
+        <section id="page-letter" class="page">
+            <div class="stars"></div>
+            <div class="nebula"
+                style="top: 20%; left: 5%; background: radial-gradient(circle, rgba(255, 215, 0, 0.08) 0%, rgba(0,0,0,0) 70%);">
+            </div>
+            <div class="nebula"
+                style="bottom: 20%; right: 5%; animation-delay: -7s; background: radial-gradient(circle, rgba(168, 85, 247, 0.08) 0%, rgba(0,0,0,0) 70%);">
+            </div>
+            <div class="birthday-balloons">
+                <div class="balloon balloon-1">🎈</div>
+                <div class="balloon balloon-2">🎈</div>
+                <div class="balloon balloon-3">🎈</div>
+            </div>
+            <div class="container">
+                <div class="letter-card">
+                    <div class="letter-decoration">✨ 🎂 ✨</div>
+                    <div class="letter-header">
+                        <h2> Wishing you a very happy birthday!</h2>
+                    </div>
+                    <div class="letter-body">
+                        <p id="letter-content">
+
+                            It’s been over two years since I’ve known you, and I can confidently say that you are one of
+                            the most genuine and dependable people I’ve met. Your work ethic, consistency, and
+                            willingness to help others are truly commendable.
+
+                            You lead by example through the way you handle responsibilities, support people around you,
+                            and stay committed to what you care about. I’ve seen your dedication, your perseverance, and
+                            the effort you put in even during challenging times, which speaks volumes about your
+                            character.
+
+                            I truly wish you continued success, good health, and happiness in the year ahead. May you
+                            keep growing, learning, and achieving everything you set out to do.
+
+                            Wishing you a great year ahead!
+                        </p>
+                    </div>
+
+                </div>
+                <button id="btn-back-to-start" class="secondary-btn">Back to Start</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
